@@ -2,3 +2,8 @@
 zig-out/
 zig-pkg/
 *.o
+
+# TypeScript / Node
+node_modules/
+dist/
+*.tsbuildinfo
